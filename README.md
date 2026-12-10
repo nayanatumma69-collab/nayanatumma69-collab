@@ -54,7 +54,7 @@ Generates and refines content with LLMs, Groq API and prompt engineering.
 **🎓 Student Success Dashboard** · [Live app](https://student-success-at-risk-prediction.streamlit.app/)<br>
 Analyzes performance to identify students who may need support.
 
-**🛡️ ClaimForge AI** · [Live app](https://claimforge-ai.streamlit.app/)<br>
+**🛡️ ClaimForge AI** · [Live app](https://claimforgeai.streamlit.app/)<br>
 Claims agent exploring RAG, document checks and human review.
 
 <br clear="right" />
